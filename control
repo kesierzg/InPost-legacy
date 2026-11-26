@@ -1,0 +1,9 @@
+Package: pl.kesierzg.inpostlegacy
+Name: InPostLegacy
+Version: 1.3
+Architecture: iphoneos-arm
+Description: InPost parcel tracking and pickup codes for legacy iOS devices
+Maintainer: kesierzg
+Author: kesierzg
+Section: Utilities
+Depends: firmware (>= 6.0)

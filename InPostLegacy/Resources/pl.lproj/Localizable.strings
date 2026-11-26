@@ -1,0 +1,3 @@
+/* Polish is the source language: keys are the Polish strings themselves, so
+   this table stays empty. It exists so iOS lists Polish as a supported
+   localization and picks it for Polish phones. */

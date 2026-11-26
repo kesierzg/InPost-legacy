@@ -1,0 +1,12 @@
+.DS_Store
+build/
+sdk/
+.theos/
+*.deb
+*.ipa
+*.apk
+*.apkm
+*.xapk
+*.log
+todo.txt
+__pycache__/

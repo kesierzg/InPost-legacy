@@ -1,0 +1,303 @@
+/* English UI. Keys are the Polish source strings (see L10n.h).
+   Regenerate the key list with: python3 -I tools/list_strings.py InPostLegacy */
+
+/* Tabs */
+"Odbierz" = "Pick up";
+"Paczkomaty" = "Lockers";
+"Ustawienia" = "Settings";
+
+/* Remote open */
+"Otwórz (symulacja)" = "Open (simulation)";
+"Otwórz zdalnie" = "Open remotely";
+"Anuluj" = "Cancel";
+"Strona %@" = "Side: %@";
+"lewa" = "left";
+"prawa" = "right";
+"Kolumna %@" = "Column %@";
+"Rząd %@" = "Row %@";
+"Skrytka %@\n%@" = "Compartment %@\n%@";
+"Skrytka %@" = "Compartment %@";
+"Skrytka otwarta" = "Compartment open";
+"paczkomat" = "the locker";
+"Skrytka otworzy się naprawdę. Udawana lokalizacja: wysyłana jest pozycja paczkomatu, nie Twoja. Jeśli nie stoisz przy nim, paczkę może zabrać ktoś inny." = "The compartment will really open. Fake location: the locker's position is sent, not yours. If you're not standing at it, someone else may take the parcel.";
+"Skrytka otworzy się naprawdę. Stań przy paczkomacie, aplikacja sprawdzi Twoją lokalizację." = "The compartment will really open. Stand at the locker, the app will check your location.";
+"\n\n(Paczka testowa: wszystko jest symulowane, nic się nie otworzy.)" = "\n\n(Test parcel: everything is simulated, nothing will open.)";
+"Dalej" = "Continue";
+"Jestem przy paczkomacie" = "I'm at the locker";
+"Lokalizacja…" = "Location…";
+"Ustalanie Twojej pozycji." = "Finding your position.";
+"Sprawdzanie…" = "Checking…";
+"Łączenie z paczkomatem." = "Connecting to the locker.";
+"Gotowe do otwarcia" = "Ready to open";
+"Po naciśnięciu przycisku otworzy się skrytka z Twoją paczką w paczkomacie %@." = "When you press the button, the compartment with your parcel in locker %@ will open.";
+"Otwórz skrytkę" = "Open compartment";
+"Otwieranie…" = "Opening…";
+"Za chwilę skrytka się otworzy." = "The compartment will open in a moment.";
+"Wyjmij paczkę i zamknij drzwiczki." = "Take your parcel and close the door.";
+"Drzwiczki zamknięte" = "Door closed";
+"Masz paczkę? Jeśli nie zdążyłeś jej wyjąć, otwórz skrytkę ponownie." = "Got your parcel? If you didn't manage to take it out, open the compartment again.";
+"Mam paczkę" = "I have it";
+"Otwórz ponownie" = "Open again";
+"Kończenie…" = "Finishing…";
+"Paczka odebrana" = "Parcel picked up";
+"Dziękujemy!" = "Thank you!";
+"Zamknij" = "Close";
+"Nie udało się" = "That didn't work";
+"Skrytka się nie otworzyła (%@). Spróbuj ponownie albo odbierz paczkę kodem." = "The compartment didn't open (%@). Try again or pick up the parcel with the code.";
+"brak odpowiedzi" = "no response";
+
+/* Network and login errors */
+"Błąd" = "Error";
+"Sesja wygasła. Zaloguj się ponownie." = "Session expired. Please log in again.";
+"Błąd serwera (%ld)" = "Server error (%ld)";
+"Ten kod QR nie zawiera danych logowania." = "This QR code doesn't contain login data.";
+"Nie rozpoznano kodu. Zeskanuj kod QR ze strony pomocniczej albo adres, na którym skończyło się logowanie (…/callback?code=…)." = "Code not recognised. Scan the QR code from the helper page, or the address where the login ended (…/callback?code=…).";
+"Ten adres pochodzi z innego linku logowania. Wygeneruj link na tym telefonie i zaloguj się nim jeszcze raz." = "This address comes from a different login link. Generate a link on this phone and log in with it again.";
+"Serwer nie zwrócił tokenu." = "The server didn't return a token.";
+"%@\n\nKod logowania ważny jest tylko chwilę i działa raz. Zaloguj się ponownie i zeskanuj od razu." = "%@\n\nThe login code is only valid briefly and works once. Log in again and scan right away.";
+"Serwer odrzucił kod logowania." = "The server rejected the login code.";
+"Błędna odpowiedź serwera" = "Invalid server response";
+"Serwer nie zwrócił sesji otwarcia." = "The server didn't return an opening session.";
+
+/* Location */
+"Usługi lokalizacji są wyłączone dla tej aplikacji. Włącz je w Ustawienia → Prywatność → Lokalizacja." = "Location Services are off for this app. Turn them on in Settings → Privacy → Location Services.";
+"Nie udało się ustalić lokalizacji. Wyjdź na zewnątrz albo spróbuj ponownie." = "Couldn't determine your location. Go outside or try again.";
+"Brak zgody na lokalizację. Włącz ją w Ustawienia → Prywatność → Lokalizacja." = "Location access denied. Turn it on in Settings → Privacy → Location Services.";
+
+/* Lockers tab */
+"Lista" = "List";
+"Mapa" = "Map";
+"W pobliżu" = "Nearby";
+"Kod paczkomatu, miasto lub ulica" = "Locker code, city or street";
+"Ustalanie lokalizacji…" = "Finding your location…";
+"%@\nMożesz też wyszukać paczkomat powyżej." = "%@\nYou can also search for a locker above.";
+"Szukanie paczkomatów…" = "Searching for lockers…";
+"Szukanie…" = "Searching…";
+"Nic nie znaleziono." = "Nothing found.";
+"Paczkomat" = "Locker";
+"Adres" = "Address";
+"Gdzie" = "Where";
+"Godziny" = "Hours";
+"Całą dobę" = "24/7";
+"Odległość" = "Distance";
+"Nawiguj" = "Directions";
+
+/* Login */
+"Link logowania" = "Login link";
+"1. Zeskanuj ten kod nowszym telefonem i zaloguj się w przeglądarce.\n2. Na końcu przeglądarka zostanie na stronie …/callback?code=…\n3. Udostępnij tę stronę jako kod QR (Chrome: Udostępnij → Kod QR) i od razu zeskanuj go tutaj, bo kod szybko wygasa.\n\nJeśli zamiast przeglądarki otworzy się aplikacja InPost, zaloguj się w karcie incognito." = "1. Scan this code with a newer phone and log in in the browser.\n2. At the end the browser stays on the page …/callback?code=…\n3. Share that page as a QR code (Chrome: Share → QR code) and scan it here right away, the code expires quickly.\n\nIf the InPost app opens instead of the browser, log in in an incognito tab.";
+"Zeskanuj adres zwrotny" = "Scan the return address";
+"Strona logowania InPost nie działa na iOS 6. Zaloguj się na komputerze albo nowszym telefonie:\n\n1. Otwórz %@\n2. Wygeneruj link i zaloguj się kontem InPost.\n3. Wklej tam adres, na którym skończyło się logowanie.\n4. Zeskanuj pokazany kod QR tym iPhone'em. Zrób to od razu, bo kod szybko wygasa." = "The InPost login page doesn't work on iOS 6. Log in on a computer or a newer phone:\n\n1. Open %@\n2. Generate a link and log in with your InPost account.\n3. Paste there the address where the login ended.\n4. Scan the QR code it shows with this iPhone. Do it right away, the code expires quickly.";
+"Zeskanuj kod QR" = "Scan QR code";
+"Wklej kod ręcznie" = "Paste code manually";
+"Bez strony pomocniczej: pokaż link logowania" = "Without the helper page: show login link";
+"Wklej kod" = "Paste code";
+"Treść kodu QR ze strony pomocniczej albo adres …/callback?code=…" = "The QR code text from the helper page, or the address …/callback?code=…";
+"Zaloguj" = "Log in";
+
+/* Parcel statuses (fallback when the server sends no event title) */
+"Przygotowana przez nadawcę" = "Prepared by sender";
+"Nadana w paczkomacie" = "Dropped off at a locker";
+"Nadana w punkcie" = "Dropped off at a point";
+"Odebrana od nadawcy" = "Collected from sender";
+"Odebrana przez kuriera" = "Collected by courier";
+"Odebrana z punktu" = "Collected from the point";
+"Przyjęta w oddziale" = "Received at branch";
+"W trasie" = "In transit";
+"Przyjęta w sortowni" = "Received at sorting centre";
+"Wysłana z sortowni" = "Sent from sorting centre";
+"Przyjęta w oddziale docelowym" = "Received at destination branch";
+"Wydana do doręczenia" = "Out for delivery";
+"Kurier w drodze" = "Courier on the way";
+"Gotowa do odbioru" = "Ready for pickup";
+"Gotowa do odbioru w punkcie" = "Ready for pickup at the point";
+"Gotowa do odbioru w oddziale" = "Ready for pickup at the branch";
+"W paczkomacie tymczasowym" = "In a temporary locker";
+"Upłynął termin odbioru" = "Pickup time expired";
+"Awizo" = "Notice left";
+"Doręczona" = "Delivered";
+"Zwrócona do nadawcy" = "Returned to sender";
+"Anulowana" = "Cancelled";
+"Paczka" = "Parcel";
+"Paczka testowa (debug), ten kod niczego nie otworzy" = "Test parcel (debug), this code won't open anything";
+
+/* Parcel screens */
+"Status" = "Status";
+"Numer" = "Number";
+"Nadawca" = "Sender";
+"Odbierz do" = "Pick up by";
+"W punkcie od" = "At the point since";
+"Odebrana" = "Picked up";
+"Telefon" = "Phone";
+"Rozmiar" = "Size";
+"Pobranie" = "Cash on delivery";
+"%@ zł%@" = "%@ PLN%@";
+" (opłacone)" = " (paid)";
+"KOD ODBIORU" = "PICKUP CODE";
+"Otwórz zdalnie (symulacja)" = "Open remotely (simulation)";
+"Zeskanuj kod QR w paczkomacie albo wpisz numer telefonu i kod odbioru. Dotknij kodu, aby rozjaśnić ekran." = "Scan the QR code at the locker, or enter the phone number and pickup code. Tap the code to brighten the screen.";
+"Kod odbioru paczki InPost: %@" = "InPost parcel pickup code: %@";
+"\nNumer telefonu: %@" = "\nPhone number: %@";
+"\nPaczkomat: %@%@" = "\nLocker: %@%@";
+"\nOdbierz do: %@" = "\nPick up by: %@";
+"Udostępnij kod odbioru" = "Share pickup code";
+"Kopiuj kod" = "Copy code";
+"Wyślij SMS-em" = "Send by SMS";
+"Szczegóły" = "Details";
+"Historia" = "History";
+"Nawiguj do paczkomatu" = "Directions to locker";
+"Moje paczki" = "My parcels";
+"Do odbioru" = "To pick up";
+"W drodze" = "On the way";
+"Zakończone" = "Finished";
+"Brak paczek." = "No parcels.";
+"Zaktualizowano: %@" = "Updated: %@";
+"Sesja wygasła" = "Session expired";
+"Zaloguj się ponownie." = "Please log in again.";
+"Nie udało się odświeżyć: %@\n%@" = "Couldn't refresh: %@\n%@";
+
+/* Scanner */
+"Skanuj kod QR" = "Scan QR code";
+"Nakieruj aparat na kod QR.\nTrzymaj telefon nieruchomo, ok. 20-30 cm od ekranu." = "Point the camera at the QR code.\nHold the phone still, about 20-30 cm from the screen.";
+"Brak dostępu do aparatu.\n%@" = "No camera access.\n%@";
+"To nie jest kod logowania InPost. Zeskanuj właściwy kod QR." = "That's not an InPost login code. Scan the right QR code.";
+
+/* Settings */
+"Wygląd" = "Appearance";
+"Zdalne otwieranie" = "Remote opening";
+"Testowanie" = "Testing";
+"Informacje" = "About";
+"Zamiast pozycji z GPS wysyła współrzędne paczkomatu, więc skrytka otworzy się także wtedy, gdy nie stoisz przy nim. Paczkę może wtedy zabrać ktoś inny. Prawdopodobnie narusza to regulamin InPost. Używasz na własne ryzyko." = "Sends the locker's coordinates instead of your GPS position, so the compartment opens even when you're not standing at it. Someone else may then take the parcel. This probably breaks InPost's terms. Use at your own risk.";
+"Nieoficjalny klient. Nie jest powiązany z InPost sp. z o.o." = "Unofficial client. Not affiliated with InPost sp. z o.o.";
+"Żółty" = "Yellow";
+"Szary" = "Grey";
+"Udawaj lokalizację" = "Fake location";
+"Paczka testowa" = "Test parcel";
+"Wersja" = "Version";
+"Autor" = "Author";
+"Podziękowania" = "Thanks to";
+"Wyloguj" = "Log out";
+"Wylogować się?" = "Log out?";
+
+/* Nadaj tab: sent parcels and returns */
+"Zwrot" = "Return";
+"Do nadania" = "To drop off";
+"Czeka na akceptację sklepu" = "Waiting for the shop to accept";
+"Gotowy do nadania" = "Ready to drop off";
+"Nadany" = "Dropped off";
+"Dostarczony do sklepu" = "Delivered to the shop";
+"Odrzucony przez sklep" = "Rejected by the shop";
+"Kod wygasł" = "Code expired";
+"Anulowany" = "Cancelled";
+"Sklep testowy (debug), ten kod niczego nie nada" = "Test shop (debug), this code won't send anything";
+"Nie pasuje" = "Doesn't fit";
+"Zwrot utworzony" = "Return created";
+"Sklep" = "Shop";
+"Zamówienie" = "Order";
+"Numer zwrotu" = "Return number";
+"Powód" = "Reason";
+"Opis" = "Description";
+"Nadaj do" = "Drop off by";
+"Utworzony" = "Created";
+"Dostarczony" = "Delivered";
+"KOD ZWROTU" = "RETURN CODE";
+"Zeskanuj kod QR w paczkomacie albo wpisz w nim kod zwrotu. Dotknij kodu, aby rozjaśnić ekran." = "Scan the QR code at the locker or type the return code into it. Tap the code to brighten the screen.";
+"Kopiuj kod zwrotu" = "Copy return code";
+"Skopiowano" = "Copied";
+
+/* Settings */
+"Język" = "Language";
+"Automatyczny" = "Automatic";
+
+"Nadaj" = "Send";
+"Przesyłka" = "Shipment";
+"Odbiorca" = "Receiver";
+"Nadaj w" = "Drop off at";
+"Do paczkomatu" = "To locker";
+"KOD NADANIA" = "DROP-OFF CODE";
+"Zeskanuj kod QR w paczkomacie albo wpisz w nim kod nadania. Dotknij kodu, aby rozjaśnić ekran." = "Scan the QR code at the locker or type the drop-off code into it. Tap the code to brighten the screen.";
+"Nową paczkę do paczkomatu nadasz przyciskiem +. Zwroty tworzy się w oficjalnej aplikacji InPost albo w sklepie, a kod pojawi się tutaj." = "Send a new parcel to a locker with the + button. Returns are created in the official InPost app or with the shop, and the code will show up here.";
+"Brak przesyłek i zwrotów." = "No shipments or returns.";
+"Zwrot: %@" = "Return: %@";
+"Odbiorca testowy (debug), ten kod niczego nie nada" = "Test receiver (debug), this code won't send anything";
+
+/* Add a parcel by number */
+"Dodaj paczkę" = "Add parcel";
+"Wpisz numer przesyłki, a paczka pojawi się na liście." = "Enter the shipment number and the parcel will show up in the list.";
+"Dodaj" = "Add";
+"Numer przesyłki" = "Shipment number";
+"To nie wygląda na numer przesyłki." = "That doesn't look like a shipment number.";
+"Nie udało się dodać paczki" = "Couldn't add the parcel";
+
+/* Send a parcel */
+"Serwer nie zwrócił zamówienia." = "The server didn't return an order.";
+"Nowa paczka" = "New parcel";
+"Paczkomat odbiorcy" = "Receiver's locker";
+"Gabaryt" = "Size";
+"Nie udało się pobrać cen: %@" = "Couldn't load prices: %@";
+"Po opłaceniu BLIKIEM paczka pojawi się w zakładce Nadaj z kodem nadania. Nadasz ją w dowolnym paczkomacie." = "Once paid with BLIK, the parcel shows up in the Send tab with its drop-off code. You can drop it off at any locker.";
+"\n\nPaczka testowa jest włączona: zamówienie i płatność są tylko symulowane, nic nie zostanie nadane ani pobrane." = "\n\nTest parcel is on: the order and payment are only simulated, nothing will be sent or charged.";
+"Imię" = "First name";
+"Nazwisko" = "Last name";
+"Telefon (9 cyfr)" = "Phone (9 digits)";
+"E-mail" = "E-mail";
+"Wybierz paczkomat" = "Choose a locker";
+"Gabaryt %@ · %@" = "Size %@ · %@";
+"maks. %@ x %@ x %@ cm, do %@ kg" = "max. %@ x %@ x %@ cm, up to %@ kg";
+"Zapłać BLIKIEM (%@)" = "Pay with BLIK (%@)";
+"Nadaj i zapłać BLIKIEM" = "Send and pay with BLIK";
+"Nadaj i zapłać BLIKIEM (%@)" = "Send and pay with BLIK (%@)";
+"Podaj imię i nazwisko odbiorcy." = "Enter the receiver's name.";
+"Numer telefonu odbiorcy musi mieć 9 cyfr." = "The receiver's phone number must have 9 digits.";
+"Podaj e-mail odbiorcy." = "Enter the receiver's e-mail.";
+"Wybierz paczkomat odbiorcy." = "Choose the receiver's locker.";
+"Brak ceny dla tego gabarytu. Wróć i spróbuj ponownie." = "No price for this size. Go back and try again.";
+"Podaj swoje imię i nazwisko (nadawca)." = "Enter your name (sender).";
+"Podaj swój e-mail (nadawca)." = "Enter your e-mail (sender).";
+"Uzupełnij dane" = "Missing details";
+"Do: %@ %@, +48 %@\nPaczkomat: %@\nGabaryt %@, %@\n\nZa chwilę podasz kod BLIK." = "To: %@ %@, +48 %@\nLocker: %@\nSize %@, %@\n\nYou'll enter a BLIK code next.";
+"Nadać paczkę?" = "Send the parcel?";
+"Zamów" = "Order";
+"Nie udało się utworzyć przesyłki" = "Couldn't create the shipment";
+"Kod BLIK" = "BLIK code";
+"Do zapłaty: %@\nWpisz 6-cyfrowy kod z aplikacji banku." = "To pay: %@\nEnter the 6-digit code from your bank app.";
+"Zapłać" = "Pay";
+"Kod BLIK ma 6 cyfr." = "A BLIK code has 6 digits.";
+"Płatność odrzucona" = "Payment declined";
+"%@\n\nSpróbuj z nowym kodem BLIK." = "%@\n\nTry again with a new BLIK code.";
+"Nowy kod" = "New code";
+"Potwierdź płatność" = "Confirm the payment";
+"Zatwierdź płatność BLIK w aplikacji banku." = "Approve the BLIK payment in your bank app.";
+"Status płatności: %@\n\nSpróbuj z nowym kodem BLIK." = "Payment status: %@\n\nTry again with a new BLIK code.";
+"Płatność niepotwierdzona" = "Payment not confirmed";
+"Nie widać jeszcze potwierdzenia płatności. Jeśli została zatwierdzona, paczka pojawi się w zakładce Nadaj po odświeżeniu." = "No payment confirmation yet. If it was approved, the parcel will show up in the Send tab after a refresh.";
+"Paczka jest opłacona. Kod nadania znajdziesz w zakładce Nadaj → Do nadania." = "The parcel is paid. You'll find the drop-off code under Send → To drop off.";
+"\n\nNumer przesyłki: %@" = "\n\nShipment number: %@";
+"\n\n(Symulacja: nic nie zostało nadane.)" = "\n\n(Simulation: nothing was sent.)";
+"Nadano!" = "Sent!";
+"Wpisz kod paczkomatu (np. WAW01M) albo adres i naciśnij Szukaj." = "Enter a locker code (e.g. WAW01M) or an address and tap Search.";
+"Nie udało się wyszukać: %@" = "Search failed: %@";
+
+/* InCoins send coupon */
+"-50% na nadanie paczki (test)" = "-50% off sending a parcel (test)";
+"Masz kupon InCoins" = "You have an InCoins coupon";
+"%@\n\nUżyć go do tej paczki?" = "%@\n\nUse it for this parcel?";
+"Nie" = "No";
+"Użyj kuponu" = "Use coupon";
+"zniżka na nadanie paczki" = "a discount on sending a parcel";
+"Kupon za InCoins" = "InCoins coupon";
+"Masz %ld InCoins. Wymienić %ld na kupon: %@?\n\nMonety zostaną pobrane od razu. Jeśli nie nadasz paczki, kupon zostanie na koncie na następny raz." = "You have %ld InCoins. Exchange %ld for a coupon: %@?\n\nThe coins are taken right away. If you don't send the parcel, the coupon stays on your account for next time.";
+"Nie, dziękuję" = "No, thanks";
+"Wymień" = "Exchange";
+"Nie udało się wymienić InCoins: %@" = "Couldn't exchange InCoins: %@";
+"Kupon nie zadziałał: %@" = "The coupon didn't work: %@";
+"Kupon InCoins" = "InCoins coupon";
+"Nadaj bez kuponu" = "Send without coupon";
+"\n\nTwoje InCoins: %ld" = "\n\nYour InCoins: %ld";
+"\n\nKupon %@: -%@" = "\n\nCoupon %@: -%@";
+"%@ z kuponem (zamiast %@)" = "%@ with coupon (instead of %@)";
+"Serwer nie zwrócił kodu kuponu." = "The server didn't return a coupon code.";
+
+/* Send feature switch (Testowanie) */
+"Nadawanie paczek (beta)" = "Sending parcels (beta)";
+"Nadawanie paczek i tworzenie zwrotów nie jest jeszcze obsługiwane. Zrób to w oficjalnej aplikacji InPost albo w sklepie, a kod pojawi się tutaj." = "Sending parcels and creating returns isn't supported yet. Do it in the official InPost app or with the shop, and the code will show up here.";
+"Paczka testowa dodaje fałszywą paczkę do odbioru, przesyłkę do nadania i zwrot.\n\nNadawanie paczek (beta) pokazuje przycisk + w zakładce Nadaj. Bez paczki testowej zamówienia i płatności BLIK są prawdziwe." = "Test parcel adds a fake parcel to pick up, a shipment to drop off and a return.\n\nSending parcels (beta) shows the + button in the Send tab. Without the test parcel, orders and BLIK payments are real.";

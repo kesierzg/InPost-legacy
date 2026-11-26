@@ -1,0 +1,2 @@
+/* English Info.plist strings */
+"NSLocationUsageDescription" = "For remote compartment opening (the locker checks that you're standing at it) and for finding lockers nearby.";
