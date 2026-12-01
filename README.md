@@ -1,7 +1,7 @@
 # InPost Legacy
 
 <p align="center">
-  <img src="release.jpg" width="300" alt="InPost Legacy running on an iPhone 4S">
+  <img src="release.png" width="300" alt="InPost Legacy running on an iPhone 4S">
 </p>
 
 An unofficial InPost Mobile client for jailbroken iOS 6, ported from the Android app
